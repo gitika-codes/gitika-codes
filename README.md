@@ -4,7 +4,7 @@
 - 🌱 I'm currently learning coding
 - 💻 I love to make websites
 - 🎯 My goal is to become a great developer
-
+  - I Love to study 
 ### 🛠️ Skills I am learning
 - HTML
 - CSS
